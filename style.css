@@ -1,0 +1,96 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff8f0;
+    color: #333;
+}
+
+/* Heading */
+h1 {
+    background-color: orange;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    color: white;
+    font-size: 40px;
+}
+
+/* Info Section */
+i {
+    display: inline-block;
+    background-color: rgb(197, 228, 143);
+    padding: 5px 10px;
+    margin: 15px;
+    font-style: normal;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+p {
+    padding: 0 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Top Products Section */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    color: #d35400;
+}
+
+/* Product Gallery */
+div {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+a {
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+a img {
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+a:hover img {
+    transform: scale(1.1);
+}
+
+a:hover {
+    color: #e67e22;
+}
+
+/* Website Link */
+.footer-link {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.footer-link a {
+    font-size: 20px;
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #e74c3c;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.footer-link a:hover {
+    background-color: #e74c3c;
+    color: white;
+}
